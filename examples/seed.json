@@ -1,0 +1,17 @@
+{
+  "categories": [
+    { "id": 1, "name": "Engineering", "slug": "engineering", "color": "blue" },
+    { "id": 2, "name": "Design", "slug": "design", "color": "pink" }
+  ],
+  "UserSchema": [
+    {
+      "id": "8c2e8c7e-2f5b-4d53-9a53-3a9b8c1b1d11",
+      "name": "Ada Lovelace",
+      "email": "ada@example.com",
+      "avatar": "https://example.com/ada.png",
+      "role": "admin",
+      "isActive": true,
+      "createdAt": "2024-01-15T09:30:00.000Z"
+    }
+  ]
+}
